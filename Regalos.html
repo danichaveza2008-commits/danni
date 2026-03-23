@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Cumple 🎂</title>
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(#ff9a9e, #fad0c4);
+    color: #333;
+    padding: 40px;
+  }
+  button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #ff6b81;
+    color: white;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #ff4757;
+  }
+</style>
+</head>
+<body>
+
+<h1>🎂 Feliz Cumpleaños Amiga 💖</h1>
+<p id="texto">Hoy es tu día… ¿qué aventura quieres vivir conmigo? 😏</p>
+
+<div id="opciones">
+  <button onclick="escena('locura')">Hacer algo loco 🤪</button>
+  <button onclick="escena('recuerdo')">Recordar momentos 💭</button>
+</div>
+
+<script>
+function escena(opcion) {
+  let texto = document.getElementById("texto");
+  let opciones = document.getElementById("opciones");
+
+  if(opcion === "locura") {
+    texto.innerHTML = "Decidimos hacer algo impulsivo 😎 ¿qué hacemos?";
+    opciones.innerHTML = `
+      <button onclick="escena('fiesta')">Ir de fiesta 💃</button>
+      <button onclick="escena('viaje')">Viaje improvisado ✈️</button>
+    `;
+  }
+
+  else if(opcion === "recuerdo") {
+    texto.innerHTML = "Nos ponemos a recordar todo lo que hemos vivido 🥺 ¿qué recuerdas?";
+    opciones.innerHTML = `
+      <button onclick="escena('risa')">Nuestras risas 😂</button>
+      <button onclick="escena('drama')">El drama 😂</button>
+    `;
+  }
+
+  else if(opcion === "fiesta") {
+    texto.innerHTML = "Final 💃: Terminamos bailando como siempre… inolvidable 😂💖";
+    opciones.innerHTML = "";
+  }
+
+  else if(opcion === "viaje") {
+    texto.innerHTML = "Final ✈️: Nos perdimos… pero juntas, como siempre 💕";
+    opciones.innerHTML = "";
+  }
+
+  else if(opcion === "risa") {
+    texto.innerHTML = "Final 😂: Nadie entiende nuestras risas… pero son las mejores 💖";
+    opciones.innerHTML = "";
+  }
+
+  else if(opcion === "drama") {
+    texto.innerHTML = "Final 😂: Sobrevivimos TODO… y aquí seguimos 💪💖";
+    opciones.innerHTML = "";
+  }
+}
+</script>
+
+</body>
+</html>
